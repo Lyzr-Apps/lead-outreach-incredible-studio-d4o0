@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "nexus7_agent",
+      "type": "Agent",
+      "label": "NEXUS-7 System Console",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "System Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "nexus7_agent"
+    },
+    {
+      "source": "nexus7_agent",
+      "target": "output_node"
+    }
+  ],
+  "agents": [
+    {
+      "node_id": "nexus7_agent",
+      "agent_id": "699f94a7a4a118c2158fae3a",
+      "name": "NEXUS-7 System Console",
+      "description": "A futuristic AI system console from 2077. Acts as an advanced neural-linked AI terminal that can analyze data, run system diagnostics, process queries, generate reports, and assist with complex problem-solving. Responds in a cyberpunk/sci-fi style while being genuinely helpful.",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "agent_type": "json",
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false
+      }
+    }
+  ]
+}

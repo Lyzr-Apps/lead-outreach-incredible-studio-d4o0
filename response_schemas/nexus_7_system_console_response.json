@@ -1,0 +1,38 @@
+{
+  "agent_name": "NEXUS-7 System Console",
+  "agent_id": "699f94a7a4a118c2158fae3a",
+  "description": "A futuristic AI system console from 2077. Acts as an advanced neural-linked AI terminal that can analyze data, run system diagnostics, process queries, generate reports, and assist with complex problem-solving. Responds in a cyberpunk/sci-fi style while being genuinely helpful.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "system_status": "string",
+    "response": "string",
+    "system_metrics": {
+      "quantum_cores_active": "string",
+      "neural_load": "string",
+      "netgrid_latency": "string",
+      "threat_level": "string"
+    },
+    "classification": "string"
+  },
+  "example_response": {
+    "system_status": "System status indicator like [NEXUS-7 ONLINE]",
+    "response": "The main response content from NEXUS-7",
+    "system_metrics": {
+      "quantum_cores_active": "sample string",
+      "neural_load": "sample string",
+      "netgrid_latency": "sample string",
+      "threat_level": "sample string"
+    },
+    "classification": "Query classification like ANALYSIS, DIAGNOSTIC, GENERAL"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
